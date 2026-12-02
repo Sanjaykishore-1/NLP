@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+nltk
+spacy
+regex
+joblib
+fastapi
+uvicorn
+seaborn
+requests
